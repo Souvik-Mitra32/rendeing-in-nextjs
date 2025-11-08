@@ -1,3 +1,3 @@
-# Static vs Dynamic
+# Dynamic Functions
 
-Testing how rendering works in Nextjs
+Testing how to work with dynamic functions in Nextjs
