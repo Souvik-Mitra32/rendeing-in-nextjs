@@ -1,9 +1,8 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Static vs Dynamic",
-  description:
-    "Testing how rendering works in Nextjs between static and dynamic routes",
+  title: "Static paths",
+  description: "Testing how static site generation (SSG) works.",
 }
 
 export default function RootLayout({

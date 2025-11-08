@@ -1,3 +1,3 @@
-# Static vs Dynamic
+# Static Paths
 
-Testing how rendering works in Nextjs
+Testing how static site generation (SSG) works.
